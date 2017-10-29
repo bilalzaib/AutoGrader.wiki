@@ -1,4 +1,4 @@
-This system was specifically design for Python assignment where input for the code were taken using Pytest and Pytest-timeout was used for timeout purpose. Each test case get its own timeout mean if there are three test case and timeout is 3 seconds that indicate that code each test case can run for max 3 seconds and cumulatively 9 seconds in total for all three test cases.
+This system was specifically design for Python assignment where input for the code were taken using Pytest and Pytest-timeout was used for timeout purpose. Each test case gets it own timeout mean if there are three test case and timeout is 3 seconds this indicate that each test case can run for max 3 seconds and cumulatively 9 seconds in total for all three test cases.
 
 ## Adding Assignment
 Assignment can be added via assignment page.
