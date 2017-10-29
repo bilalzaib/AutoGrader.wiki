@@ -45,4 +45,4 @@ def test_hello():
 
     assert out == '\n'.join(ground)
 ```
-Note: Test cases can be changed accordingly.
+_Note: Test cases can be changed accordingly._
